@@ -1,1 +1,2 @@
 mi primer archivo donde voy a realizar pruebas
+voy a añadir algo al archivo2
