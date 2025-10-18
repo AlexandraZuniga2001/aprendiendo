@@ -1,1 +1,2 @@
 Hola, este es mi primer texto en bash
+Estoy trabajando sobre este archivo
